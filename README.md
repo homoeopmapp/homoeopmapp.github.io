@@ -1,1 +1,0 @@
-# homoeopmapp.github.io
